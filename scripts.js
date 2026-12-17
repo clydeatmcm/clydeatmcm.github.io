@@ -1,4 +1,4 @@
-/* IT103L.A221 TOPIC 3 FINAL SOLUTION: Worksheets 11-15. Task labels match the worksheet instructions. */
+/* IT103.A222 TOPIC 3 FINAL SOLUTION: Worksheets 11-15. Task labels match the worksheet instructions. */
 // Your portfolio behavior belongs in this file.
 /* W13-T2: Find the search box and collect the project cards. */
 const search = document.querySelector("#project-search");
