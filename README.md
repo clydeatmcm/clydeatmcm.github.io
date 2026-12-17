@@ -1,2 +1,2 @@
 # clydeatmcm.github.io
-Balaman Personal Portfolio
+Balaman Personal Portfolio using Bootstrap CSS and Vanilla JS
