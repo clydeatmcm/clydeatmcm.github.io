@@ -1,52 +1,57 @@
-/* IT103.A222 additional note here. TOPIC 3 FINAL SOLUTION: Worksheets 11-15. Task labels match the worksheet instructions. */
-/* Portfolio styles load after Bootstrap. */
-body {
-  color: #183153;
-  background: #f7f9fc;
+/* CSS Boilerplate */
+.portfolio {
+    background-color: #dfd8c1;
+
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    margin: 0;
+    font: 1rem/1.5 system-ui, sans-serif;
+    color: #4b0846; /*#RED GREEN BLUE*/
 }
-section {
-  scroll-margin-top: 1rem;
+
+nav, main{
+    padding: 1.25rem;
+    overflow-wrap: anywhere;
 }
-.project-item[hidden],
-[hidden] {
-  display: none !important;
+
+nav {
+    background-color: #4eb314;
 }
-.project-card img {
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
-.project-card {
-  transition: box-shadow 0.18s ease;
+
+nav a {
+    display: block;
+    padding: 0.65rem 0;
+    color: #8f0707;
 }
-.project-card:hover {
-  box-shadow: 0 0.5rem 1.5rem #18315318;
+
+/* Responsive Design */
+
+/* Tablet Design */
+@media (max-width: 768px){
+    .portfolio {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    nav ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 1rem;
+    }
+
 }
-/* W15-T5: Make controls easy to use with a keyboard and on small screens. */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-select:focus-visible {
-  outline: 3px solid #2563eb;
-  outline-offset: 3px;
-}
-.filter-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: end;
-  gap: 1rem;
-}
-.filter-toolbar > div {
-  flex: 1 1 12rem;
-  min-width: 0;
-}
-img {
-  max-width: 100%;
-}
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
+
+/* Mobile Design */
+
+@media (max-width: 440px){
+
+    nav, main {
+        padding: 0.75rem;
+    }
+
 }
